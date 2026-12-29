@@ -13,7 +13,7 @@
 
 ## 💜 About Me
 
-I'm **Ouléye Baba LY**, also known as **OLY**, a Computer Science and Telecommunications Engineering student at **École Polytechnique de Thiès (EPT), Senegal**.
+I'm **Ouléye Baba LY**,a Computer Science and Telecommunications Engineering student at **École Polytechnique de Thiès (EPT), Senegal**.
 
 Passionate about cybersecurity, software engineering and technological innovation, I enjoy building solutions that address real-world challenges.
 
