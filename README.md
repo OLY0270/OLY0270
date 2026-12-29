@@ -112,7 +112,6 @@ An intelligent women's health platform designed to support menstrual health, cyc
 
 **Technologies:** Flutter · Python · Artificial Intelligence · RAG
 
-**Recognition:** Miss Geek Africa — Senegal Finalist
 
 ---
 
@@ -121,8 +120,6 @@ An intelligent women's health platform designed to support menstrual health, cyc
 An innovative educational solution designed to improve access to learning resources in environments with limited internet connectivity.
 
 **Technologies:** Raspberry Pi · Networking · Software Development
-
-**Recognition:** Multiple national innovation and entrepreneurship awards.
 
 ---
 
@@ -136,23 +133,7 @@ A personal finance and budget management application designed to encourage bette
 
 A smart planning application designed to help students balance academic responsibilities, personal projects, hackathons and daily activities.
 
-**Status:** In design and development.
 
----
-
-## 🏆 Achievements & Awards
-
-| Award | Project / Competition |
-| :--- | :--- |
-| 🥇 1st Prize | KOICA Maker Space — EduBox |
-| 🥈 2nd Prize | AfriTech MEDS — EduBox |
-| 🥈 2nd Prize | Banlieue Smart Days — EduBox |
-| 🥈 2nd Prize | WICE Capture The Flag — Duo Category |
-| 🥉 3rd Prize | Hult Prize Senegal — EduBox |
-| 🌍 National Finalist | Miss Geek Africa — OvaSync |
-| 🎓 Examination Center Top Student | Baccalaureate — 2024 |
-
----
 
 ## 📊 GitHub Statistics
 
@@ -191,17 +172,23 @@ A smart planning application designed to help students balance academic responsi
 
 ---
 
+
 ## 🤝 Let's Connect
 
 <div align="center">
 
-<a href="https://github.com/OLY0270">
-<img src="https://img.shields.io/badge/GitHub-19152C?style=for-the-badge&logo=github&logoColor=white"/>
+<a href="https://www.linkedin.com/in/oul%C3%A9ye-baba-ly/">
+<img src="https://img.shields.io/badge/LinkedIn-19152C?style=for-the-badge&logo=linkedin&logoColor=A78BFA"/>
 </a>
 
-<!-- Add your LinkedIn and portfolio links here -->
+<a href="https://github.com/OLY0270">
+<img src="https://img.shields.io/badge/GitHub-19152C?style=for-the-badge&logo=github&logoColor=A78BFA"/>
+</a>
+
+<!-- Portfolio coming soon -->
 
 </div>
+
 
 ---
 
