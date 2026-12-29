@@ -135,7 +135,7 @@ A smart planning application designed to help students balance academic responsi
 
 
 
-## 📊 GitHub Statistics
+<!-- ## 📊 GitHub Statistics
 
 <div align="center">
 
@@ -159,7 +159,7 @@ A smart planning application designed to help students balance academic responsi
 
 </div>
 
----
+--- -->
 
 ## 🌱 Currently Learning
 
